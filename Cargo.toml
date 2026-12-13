@@ -27,7 +27,12 @@ smallvec = { version = "1.16.5", features = ["union"] }
 
 [dev-dependencies]
 anyhow = "1.0.104"
+clap = { version = "4.6.10", features = ["derive"] }
 rstest = { version = "0.28.0", default-features = false }
+
+[[example]]
+name = "json"
+required-features = ["serde-json"]
 
 [[test]]
 name = "integration"
